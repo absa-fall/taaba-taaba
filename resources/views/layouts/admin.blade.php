@@ -11,7 +11,7 @@
     <div class="flex min-h-screen">
         <aside class="w-64 bg-gray-900 text-white flex-shrink-0">
             <div class="p-5 border-b border-gray-800">
-                <p class="font-bold">Taaba Taaba</p>
+<img src="/logo-taaba-taaba.png" alt="Taaba Taaba" class="h-8 w-auto mb-1 bg-white rounded p-1">
                 <p class="text-xs text-gray-400">Espace admin</p>
             </div>
             <nav class="p-4 space-y-1 text-sm">

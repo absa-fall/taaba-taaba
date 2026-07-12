@@ -14,6 +14,13 @@ export default {
             fontFamily: {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
             },
+            colors: {
+                taaba: {
+                    blue: '#1E6FB5',      
+                    navy: '#1B2A4A',     
+                    light: '#2D8FD5',    
+                },
+            },
         },
     },
 
